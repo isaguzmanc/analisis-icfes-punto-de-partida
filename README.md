@@ -46,7 +46,7 @@ Análisis propio.
 - El promedio sube en cada nivel de educación de la mamá.
 - El 10% mejor de los hijos de mamás sin estudios empieza en 270 puntos. El promedio de los hijos de mamás profesionales es 278.
 
-![Cuántos quedan en el top 10%](graficos/cien_vs_cien.png)
+![Cuántos quedan en el top 10%](cien_vs_cien.png)
 
 ![El mejor de un grupo vs. el promedio del otro](mejor_vs_promedio.png)
 
