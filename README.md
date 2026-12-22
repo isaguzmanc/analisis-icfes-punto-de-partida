@@ -41,14 +41,14 @@ Análisis propio.
 | 3 | 110.298 | 263,2 | 15,3 |
 | 4 | 28.096 | 267,4 | 23,6 |
 
-![Puntaje promedio según la educación de la mamá](graficos/promedio_mama.png)
+![Puntaje promedio según la educación de la mamá](promedio_mama.png)
 
 - El promedio sube en cada nivel de educación de la mamá.
 - El 10% mejor de los hijos de mamás sin estudios empieza en 270 puntos. El promedio de los hijos de mamás profesionales es 278.
 
 ![Cuántos quedan en el top 10%](graficos/cien_vs_cien.png)
 
-![El mejor de un grupo vs. el promedio del otro](graficos/mejor_vs_promedio.png)
+![El mejor de un grupo vs. el promedio del otro](mejor_vs_promedio.png)
 
 - 596 estudiantes de estrato 1 llegaron al top 1% del país (1 de cada 246).
 
