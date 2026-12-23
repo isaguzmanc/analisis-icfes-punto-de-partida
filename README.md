@@ -52,6 +52,24 @@ Análisis propio.
 
 - 596 estudiantes de estrato 1 llegaron al top 1% del país (1 de cada 246).
 
+## Papá vs. mamá
+
+Análisis aparte en [educacion_padres.ipynb](educacion_padres.ipynb), con los mismos datos de 2022-2.
+
+![Puntaje promedio por nivel: mamá vs. papá](papas_vs_mama_promedio.png)
+
+Si se mira cada uno por separado, el papá queda arriba en casi todos los niveles (entre 2 y 5 puntos más).
+
+Pero en estos datos las mamás tienen más estudios que los papás: 23,6% completó técnica, profesional o posgrado, frente a 17,3% de los papás. Hay 144.688 hogares donde la mamá estudió más que el papá y 81.717 donde pasa al revés.
+
+Cuando se comparan los mismos dos niveles cambiando quién tiene el mayor, suele pasar lo contrario. En 19 de las 22 combinaciones con al menos 500 estudiantes en cada lado, el promedio es más alto si el nivel mayor es el de la mamá.
+
+![Cuando uno tiene más estudios que el otro](papas_mismos_pares.png)
+
+La excepción más clara está arriba: en posgrado con profesional gana por poco cuando el papá tiene posgrado (319,0 frente a 316,5).
+
+El detalle completo (incluidas las respuestas "No sabe" y "No Aplica", los 22 pares y la tabla mamá × papá) está en el notebook.
+
 ## Limitaciones
 
 - Es una relación, no una causa. La educación de la mamá viene acompañada de otras cosas: ingresos, tiempo, tipo de colegio.
@@ -64,7 +82,7 @@ Análisis propio.
 
 Algunas ideas, varias salieron de los comentarios del video:
 
-- Comparar la educación del papá con la de la mamá.
+- ~~Comparar la educación del papá con la de la mamá.~~ Listo en [educacion_padres.ipynb](educacion_padres.ipynb).
 - Rural vs. urbano, y diferencias por departamento.
 - Colegio público vs. privado dentro del mismo estrato.
 - Acceso a internet y computador en la casa.
@@ -77,6 +95,7 @@ Algunas ideas, varias salieron de los comentarios del video:
 ```
 pip install -r requirements.txt
 jupyter notebook analisis_icfes.ipynb
+jupyter notebook educacion_padres.ipynb
 ```
 
 También se puede abrir en Google Colab.
